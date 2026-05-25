@@ -1,0 +1,29 @@
+
+  
+
+
+/* Animation de pulsation douce pour les alertes ou éléments en attente */
+@keyframes softPulse {
+    0%, 100% { transform: scale(1); opacity: 1; }
+    50% { transform: scale(1.03); opacity: 0.85; }
+}
+
+.animate-pulse-soft {
+    animation: softPulse 2s infinite ease-in-out;
+}
+
+/* Style de défilement personnalisé pour les tableaux (Scrollbar élégante) */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1; /* slate-300 */
+    border-radius: 20px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8; /* slate-400 */
+}
